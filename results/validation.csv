@@ -1,0 +1,10 @@
+check,value
+n_centres,258
+duplicate_names,0
+duplicate_pins,0
+coords_in_india_bbox,True
+zone_equals_pin_first_digit,True
+zones_present,"['1', '2', '3', '4', '5', '6', '7', '8']"
+pins_found_in_pincode_directory,258
+matched_office_name_found_at_pin,258
+directory_rows_pins,19586
